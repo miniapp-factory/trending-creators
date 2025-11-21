@@ -1,0 +1,40 @@
+
+# 2025-11-21 02:38:15.920223
++Code the following app
++```
++Please create a viral app with a beautiful, ultra-fast single-page web app (vanilla HTML5, CSS3 with Flexbox/Grid, vanilla JS only – no frameworks, no external CDN) that feels like "friend.tech but actually good UX".
++Key must-haves:  Discover page with trending creators & groups  
++Creator profile -> live key price (mock bonding curve: price = holders² × 0.0001 ETH equivalent, shown in fake $BASE)  
++1-tap buy/sell buttons (mock transaction modal with fake success animation + confetti)  
++Group rooms = separate tab with simple real-time chat (use localStorage + setInterval mock messages from fake users every 8–15s to simulate activity)  
++Referral system: generate unique share link → inviter gets 1 free key when invitee buys first  
++Daily login streak -> free key airdrop every 24h reset  
++Holder-only exclusive content section (mock locked posts/images)  
++Smooth animations, mobile-first, dark mode, haptic feedback on mobile
++Use only localStorage for all user data, fake wallet balance, fake transactions. Make it addictive – notifications panel with mock incoming buys, price alerts. Push complexity: leaderboard of top holders, price charts (canvas or CSS), voice message mock (just audio playback of pre-recorded clips).
++```
++
++Generate an app logo and update the app metadata title and description.
+
+# 2025-11-21 02:38:15.921876
++Code the following app
++```
++Please create a viral app with a beautiful, ultra-fast single-page web app (vanilla HTML5, CSS3 with Flexbox/Grid, vanilla JS only – no frameworks, no external CDN) that feels like "friend.tech but actually good UX".
++Key must-haves:  Discover page with trending creators & groups  
++Creator profile -> live key price (mock bonding curve: price = holders² × 0.0001 ETH equivalent, shown in fake $BASE)  
++1-tap buy/sell buttons (mock transaction modal with fake success animation + confetti)  
++Group rooms = separate tab with simple real-time chat (use localStorage + setInterval mock messages from fake users every 8–15s to simulate activity)  
++Referral system: generate unique share link → inviter gets 1 free key when invitee buys first  
++Daily login streak -> free key airdrop every 24h reset  
++Holder-only exclusive content section (mock locked posts/images)  
++Smooth animations, mobile-first, dark mode, haptic feedback on mobile
++Use only localStorage for all user data, fake wallet balance, fake transactions. Make it addictive – notifications panel with mock incoming buys, price alerts. Push complexity: leaderboard of top holders, price charts (canvas or CSS), voice message mock (just audio playback of pre-recorded clips).
++```
++
++Generate an app logo and update the app metadata title and description.
+
+# 2025-11-21 02:39:05.016130
++apply changes
+
+# 2025-11-21 02:39:05.016551
++apply changes
